@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# --- ALWAYS REMEMBER PROJECT SECRETS ---
+# Huwag na huwag itong tatanggalin para iwas hack
+.env
+.env.local
+client/.env
+api/db.php
+
+# Huwag din isama ang build folder at database backups
+dist/
+database_backup/*.sql
+
+uploads/
